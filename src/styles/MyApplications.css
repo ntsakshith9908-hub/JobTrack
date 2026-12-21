@@ -1,0 +1,90 @@
+
+.application-list {
+    display: grid;
+    gap: 18px;
+    margin-top: 25px;
+}
+
+.application-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 24px;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+}
+
+.application-card h3 {
+    margin-bottom: 8px;
+    color: #172554;
+}
+
+.application-card p {
+    margin: 5px 0;
+    color: #64748b;
+}
+
+.application-card small {
+    color: #94a3b8;
+}
+
+.application-status {
+    padding: 8px 14px;
+    border-radius: 20px;
+    background: #dbeafe;
+    color: #1d4ed8;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.application-card a,
+.applications-section .empty-state a,
+.section-heading a {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+@media (max-width: 600px) {
+    .application-card {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+.application-candidate-details {
+    margin-top: 18px;
+    padding: 15px;
+    background: #f8f9fc;
+    border-radius: 8px;
+}
+
+.application-candidate-details h4 {
+    margin-bottom: 12px;
+    color: #303449;
+}
+
+.application-candidate-details p {
+    margin: 7px 0;
+    font-size: 13px;
+    color: #62697a;
+}
+
+.resume-download-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 12px;
+    padding: 9px 14px;
+    background: #5263d9;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.resume-download-btn:hover {
+    background: #4051c4;
+}
